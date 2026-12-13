@@ -95,3 +95,4 @@ def _format_result(value: float) -> str:
     but preserves decimal places for fractional results (e.g. '2.5').
     """
     return str(int(value)) if value == int(value) else str(value)
+#STOP
